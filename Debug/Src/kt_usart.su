@@ -1,0 +1,7 @@
+../../STM32CubeF0-master/Drivers/CMSIS/Core/Include/core_cm0.h:856:34:__NVIC_SystemReset	8	static,ignoring_inline_asm
+../Src/kt_usart.c:23:6:kt_usart_handle	16	static
+../Src/kt_usart.c:42:6:process_debug_input	16	static
+../Src/kt_usart.c:67:6:handle_debug_menu	8	static
+../Src/kt_usart.c:79:6:print_debug_menu	8	static
+../Src/kt_usart.c:91:6:usart_write	24	static
+../Src/kt_usart.c:106:6:debug_write_unsigned_val	48	static
