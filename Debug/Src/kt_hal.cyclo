@@ -1,3 +1,0 @@
-../Src/kt_hal.c:21:6:kt_system_init	1
-../Src/kt_hal.c:27:6:kt_main_loop	2
-../Src/kt_hal.c:36:6:kt_tick_handler	3

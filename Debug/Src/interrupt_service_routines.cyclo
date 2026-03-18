@@ -1,4 +1,0 @@
-../Src/interrupt_service_routines.c:7:6:USART2_IRQHandler	1
-../Src/interrupt_service_routines.c:15:6:TIM1_BRK_UP_TRG_COM_IRQHandler	1
-../Src/interrupt_service_routines.c:23:6:TIM14_IRQHandler	1
-../Src/interrupt_service_routines.c:39:6:DMA1_Channel2_3_IRQHandler	3
