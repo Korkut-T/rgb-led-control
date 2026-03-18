@@ -9,6 +9,7 @@ C_SRCS += \
 ../Src/kt_hal.c \
 ../Src/kt_usart.c \
 ../Src/led_driver.c \
+../Src/led_state_machine.c \
 ../Src/main.c \
 ../Src/peripheral_init.c \
 ../Src/syscalls.c \
@@ -19,6 +20,7 @@ OBJS += \
 ./Src/kt_hal.o \
 ./Src/kt_usart.o \
 ./Src/led_driver.o \
+./Src/led_state_machine.o \
 ./Src/main.o \
 ./Src/peripheral_init.o \
 ./Src/syscalls.o \
@@ -29,6 +31,7 @@ C_DEPS += \
 ./Src/kt_hal.d \
 ./Src/kt_usart.d \
 ./Src/led_driver.d \
+./Src/led_state_machine.d \
 ./Src/main.d \
 ./Src/peripheral_init.d \
 ./Src/syscalls.d \
@@ -42,7 +45,7 @@ Src/%.o Src/%.su Src/%.cyclo: ../Src/%.c Src/subdir.mk
 clean: clean-Src
 
 clean-Src:
-	-$(RM) ./Src/interrupt_service_routines.cyclo ./Src/interrupt_service_routines.d ./Src/interrupt_service_routines.o ./Src/interrupt_service_routines.su ./Src/kt_hal.cyclo ./Src/kt_hal.d ./Src/kt_hal.o ./Src/kt_hal.su ./Src/kt_usart.cyclo ./Src/kt_usart.d ./Src/kt_usart.o ./Src/kt_usart.su ./Src/led_driver.cyclo ./Src/led_driver.d ./Src/led_driver.o ./Src/led_driver.su ./Src/main.cyclo ./Src/main.d ./Src/main.o ./Src/main.su ./Src/peripheral_init.cyclo ./Src/peripheral_init.d ./Src/peripheral_init.o ./Src/peripheral_init.su ./Src/syscalls.cyclo ./Src/syscalls.d ./Src/syscalls.o ./Src/syscalls.su ./Src/sysmem.cyclo ./Src/sysmem.d ./Src/sysmem.o ./Src/sysmem.su
+	-$(RM) ./Src/interrupt_service_routines.cyclo ./Src/interrupt_service_routines.d ./Src/interrupt_service_routines.o ./Src/interrupt_service_routines.su ./Src/kt_hal.cyclo ./Src/kt_hal.d ./Src/kt_hal.o ./Src/kt_hal.su ./Src/kt_usart.cyclo ./Src/kt_usart.d ./Src/kt_usart.o ./Src/kt_usart.su ./Src/led_driver.cyclo ./Src/led_driver.d ./Src/led_driver.o ./Src/led_driver.su ./Src/led_state_machine.cyclo ./Src/led_state_machine.d ./Src/led_state_machine.o ./Src/led_state_machine.su ./Src/main.cyclo ./Src/main.d ./Src/main.o ./Src/main.su ./Src/peripheral_init.cyclo ./Src/peripheral_init.d ./Src/peripheral_init.o ./Src/peripheral_init.su ./Src/syscalls.cyclo ./Src/syscalls.d ./Src/syscalls.o ./Src/syscalls.su ./Src/sysmem.cyclo ./Src/sysmem.d ./Src/sysmem.o ./Src/sysmem.su
 
 .PHONY: clean-Src
 

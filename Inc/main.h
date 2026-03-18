@@ -8,6 +8,7 @@
 #include "stm32f042x6.h"
 #include "peripheral_init.h"
 #include "kt_hal.h"
+#include "led_state_machine.h"
 #include "led_driver.h"
 #include "kt_usart.h"
 
@@ -27,8 +28,8 @@
 
 #define WS28xx_0		3
 #define WS28xx_1		6
-#define N_LEDs_bat		36
-#define N_LEDs_hyd		51
+#define N_LEDs_bat		15
+#define N_LEDs_hyd		15
 /*
  * The following seven defines must be in the given order, i.e.
  * the number of for example LED_Status must be smaller than the

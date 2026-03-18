@@ -32,7 +32,9 @@ int main(void)
 	Pin_Config();
 	USART2_Config();
 	Timer_Config();
-	//DMA_Init();
+	DMA_Init();
+
+	kt_system_init();
 
     /* Loop forever */
 	while (1) {

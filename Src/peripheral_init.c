@@ -21,6 +21,10 @@ void Pin_Config(void)
 	//GPIOB->MODER |= (1 << 6);
 	//GPIOB->PUPDR &=~(3 << 6);
 
+	// Configure PB3 as output (green user LED)
+	GPIOB->MODER &=~(3 << 6);
+	GPIOB->MODER |= (1 << 6);
+
 	/* Set PA2 as USART2_TX and PA15 as USART2_RX */
 	GPIOA->MODER &=~(3 << 4);
 	GPIOA->MODER |= (2 << 4);
@@ -124,8 +128,8 @@ void Timer_Config(void)
 	 * animation which shows the state of charge */
 	TIM1->CR1	|= (1 << 2);	// Only counter overflow will generate an interrupt
 	TIM1->DIER	|= (1 << 0);	// Enable update interrupt
-	TIM1->PSC	= 47999;			// Set TIM16 clock period as new: 1 ms old: 1 us
-	TIM1->ARR	= 10;		// Set TIM16 period as new: 10 ms old: 4 ms
+	TIM1->PSC	= 47999;		// Set TIM16 clock period as new: 1 ms old: 1 us
+	TIM1->ARR	= 10;			// Set TIM16 period as new: 10 ms old: 4 ms
 
 	NVIC_SetPriority(TIM1_BRK_UP_TRG_COM_IRQn, 9);
 	NVIC_EnableIRQ(TIM1_BRK_UP_TRG_COM_IRQn);

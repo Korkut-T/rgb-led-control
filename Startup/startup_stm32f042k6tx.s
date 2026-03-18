@@ -152,7 +152,7 @@ g_pfnVectors:
   .word	EXTI4_15_IRQHandler           			/* EXTI Line15 and EXTI4 interrupts                      */
   .word	TSC_IRQHandler                			/* Touch sensing interrupt                               */
   .word	DMA1_CH1_IRQHandler           			/* DMA1 channel 1 interrupt                              */
-  .word	0                             			/* Reserved                                              */
+  .word	DMA1_Channel2_3_IRQHandler     			/* Reserved                                              */
   .word	0                             			/* Reserved                                              */
   .word	ADC_COMP_IRQHandler           			/* ADC and comparator interrupts                         */
   .word	TIM1_BRK_UP_TRG_COM_IRQHandler			/* TIM1 break, update, trigger and commutation interrupt */

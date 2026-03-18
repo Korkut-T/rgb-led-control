@@ -1,8 +1,8 @@
 ../../STM32CubeF0-master/Drivers/CMSIS/Core/Include/core_cm0.h:623:22:__NVIC_EnableIRQ	16	static
 ../../STM32CubeF0-master/Drivers/CMSIS/Core/Include/core_cm0.h:730:22:__NVIC_SetPriority	24	static
 ../Src/peripheral_init.c:12:6:Pin_Config	8	static
-../Src/peripheral_init.c:77:6:CAN_Init	8	static
-../Src/peripheral_init.c:113:6:Timer_Config	8	static
-../Src/peripheral_init.c:219:6:DMA_Init	8	static
-../Src/peripheral_init.c:248:6:USART2_Config	8	static
-../Src/peripheral_init.c:287:6:SystemClock_Config	8	static
+../Src/peripheral_init.c:81:6:CAN_Init	8	static
+../Src/peripheral_init.c:117:6:Timer_Config	8	static
+../Src/peripheral_init.c:223:6:DMA_Init	8	static
+../Src/peripheral_init.c:252:6:USART2_Config	8	static
+../Src/peripheral_init.c:291:6:SystemClock_Config	8	static

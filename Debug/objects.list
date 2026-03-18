@@ -2,6 +2,7 @@
 "./Src/kt_hal.o"
 "./Src/kt_usart.o"
 "./Src/led_driver.o"
+"./Src/led_state_machine.o"
 "./Src/main.o"
 "./Src/peripheral_init.o"
 "./Src/syscalls.o"

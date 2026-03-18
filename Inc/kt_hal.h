@@ -12,6 +12,7 @@
 #define DEBUG_TICK	100
 
 
+void kt_system_init(void);
 void kt_main_loop(void);
 void kt_tick_handler(void);
 

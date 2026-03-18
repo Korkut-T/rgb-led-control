@@ -17,6 +17,8 @@ char recv_buffer[USART_RX_BUFF_SIZE];
 char debug_text[DEBUG_TEXT_SIZE];
 
 
+uint32_t test_counter = 0;
+
 extern uint16_t sys_run_counter_s;
 
 
@@ -57,6 +59,7 @@ void process_debug_input(void) {
 			debug_reg |= DEBUG_CLEAR_SCREEN;
 			break;
 		case '3':
+			clean_LED_stripes();
 			break;
 		default:
 			break;
@@ -87,6 +90,7 @@ void print_debug_menu(void) {
 	strcat(debug_text, "***************************\r\n\n");
 
 	debug_write_unsigned_val("System up time / s: ", "%8lu", sys_run_counter_s);
+	debug_write_unsigned_val("\ttest_counter:       ", "%8lu", test_counter);
 
 	usart_write(debug_text);
 }
